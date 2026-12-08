@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Frontend environment files and generated files
+/frontend/.env*
+!/frontend/.env.example
+/frontend/node_modules/
+/frontend/.next/
+/frontend/out/
